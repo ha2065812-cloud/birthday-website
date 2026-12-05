@@ -1,0 +1,388 @@
+ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffd6e7, #d9c2ff, #fff0f6);
+    color: #57245f;
+    text-align: center;
+    padding: 25px 15px;
+}
+.container,
+.birthday-page,
+.balloon-page,
+.message-container,
+.surprise-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+.card,
+.message-card,
+.surprise-card {
+    background: rgba(255, 255, 255, 0.92);
+    padding: 35px 25px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(112, 55, 120, 0.18);
+}
+h1 {
+    color: #c13b88;
+    margin-bottom: 20px;
+}
+h2 {
+    color: #9b4caf;
+    margin: 22px 0 15px;
+}
+p {
+    line-height: 1.7;
+    margin: 12px 0;
+}
+input {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    padding: 13px;
+    margin: 20px auto;
+    border: 2px solid #d78ac0;
+    border-radius: 12px;
+    font-size: 16px;
+    outline: none;
+}
+button,
+.message-btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #e75a9e, #9b59b6);
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 25px;
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+    margin: 10px 5px;
+    transition: 0.3s;
+}
+button:hover,
+.message-btn:hover {
+    transform: scale(1.06);
+    box-shadow: 0 5px 15px rgba(155, 89, 182, 0.3);
+}
+#message {
+    color: #d12b69;
+    font-weight: bold;
+}
+.birthday-page {
+    display: none;
+}
+.birthday-page.show {
+    display: block;
+    animation: appear 0.8s ease;
+}
+.intro {
+    font-size: 18px;
+}
+.message-box {
+    background: #fff0f7;
+    padding: 20px;
+    border-radius: 18px;
+    margin: 25px 0;
+}
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 25px 0;
+}
+.gallery img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 5px solid #f3b4d5;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+ .cake {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+.whole-cake {
+    display: inline-block;
+    font-size: 100px;
+}
+.cake-piece {
+    position: absolute;
+    top: 25px;
+    right: 15px;
+    font-size: 45px;
+    opacity: 0;
+    transform: translate(0, 0) scale(0.5);
+}
+.cake.cut .cake-piece {
+    animation: cakePiece 1s forwards;
+}
+@keyframes cakePiece {
+    to {
+        opacity: 1;
+        transform: translate(65px, -15px) rotate(20deg) scale(1);
+    }
+}
+.balloon-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin: 35px 0;
+}
+.balloon-item {
+    width: 140px;
+    min-height: 190px;
+}
+.balloon {
+    width: 85px;
+    height: 110px;
+    border-radius: 50% 50% 45% 45%;
+    margin: 0 auto;
+    position: relative;
+    cursor: pointer;
+    box-shadow: inset -10px -8px 15px rgba(0, 0, 0, 0.12);
+    transition: transform 0.2s;
+}
+.balloon::before {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 45px;
+    background: #9c799c;
+    top: 108px;
+    left: 50%;
+}
+.balloon::after {
+    content: "";
+    position: absolute;
+    bottom: -7px;
+    left: 35px;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-top: 12px solid #e75a9e;
+}
+.balloon:hover {
+    transform: translateY(-10px);
+}
+.pink {
+    background: #ff75b5;
+}
+.purple {
+    background: #b47bea;
+}
+.blue {
+    background: #76c7ed;
+}
+.yellow {
+    background: #ffd65a;
+}
+.balloon.popped {
+    display: none;
+}
+.wish {
+    display: none;
+    background: #fff0f7;
+    padding: 12px;
+    border-radius: 12px;
+    color: #9b397d;
+    margin: 12px auto;
+    max-width: 250px;
+}
+.wish.show {
+    display: block;
+    animation: appear 0.6s ease;
+}
+#finalWish {
+    margin: 25px auto;
+}
+.message-container {
+    max-width: 750px;
+}
+.letter {
+    background: #fff0f7;
+    padding: 25px;
+    border-radius: 18px;
+    margin: 25px 0;
+    line-height: 1.9;
+    border: 2px dashed #e5a2ce;
+}
+.letter h2 {
+    margin-top: 25px;
+}
+.signature {
+    font-weight: bold;
+    color: #c13b88;
+}
+.surprise-container {
+    max-width: 700px;
+}
+.gift {
+    font-size: 110px;
+    margin: 25px 0;
+    animation: bounce 1.5s infinite;
+}
+#surpriseMessage {
+    display: none;
+    background: #fff0f7;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 18px;
+    color: #c13b88;
+    font-size: 20px;
+    font-weight: bold;
+}
+#surpriseMessage.show {
+    display: block;
+    animation: appear 0.8s ease;
+}
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .card,
+    .message-card,
+    .surprise-card {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .gallery img {
+        width: 100%;
+        max-width: 280px;
+        height: 230px;
+    }
+
+    .balloon-container {
+        gap: 15px;
+    }
+
+    .balloon-item {
+        width: 120px;
+    }
+
+    .message-btn {
+        display: block;
+        margin: 12px auto;
+        max-width: 260px;
+    }
+}
+.gallery-container {
+    text-align: center;
+    padding: 30px 15px;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffd1dc, #e6ccff);
+}
+.gallery-container h1 {
+    color: #c2185b;
+    margin-bottom: 10px;
+}
+.swipe-gallery {
+    width: 300px;
+    height: 400px;
+    margin: 30px auto;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    touch-action: pan-y;
+}
+.swipe-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+.swipe-gallery img.active {
+    display: block;
+}
+#imageNumber {
+    font-size: 20px;
+    color: #c2185b;
+    font-weight: bold;
+}
+.swipe-gallery {
+    cursor: grab;
+    user-select: none;
+}
+.swipe-gallery:active {
+    cursor: grabbing;
+}
+.swipe-gallery img {
+    pointer-events: none;
+    -webkit-user-drag: none;
+}
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+img {
+    max-width: 100%;
+}
+button, a {
+    max-width: 100%;
+    overflow-wrap: break-word;
+}
+
+.gallery-container {
+    width: 100%;
+    min-height: 100vh;
+    padding: clamp(15px, 4vw, 40px);
+}
+.gallery-container h1 {
+    font-size: clamp(22px, 4vw, 36px);
+}
+.swipe-gallery {
+    width: min(90vw, 350px);
+    height: min(65vh, 450px);
+    min-height: 250px;
+    margin: 30px auto;
+}
+@media (max-width: 480px) {
+    .gallery-container {
+        padding: 15px 10px;
+    }
+
+    .swipe-gallery {
+        width: 90vw;
+        height: 60vh;
+    }
+}

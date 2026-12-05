@@ -1,0 +1,55 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Slwa Rzan</title>
+    <link rel="stylesheet" href="birthday.css">
+    <script src="birthday.js" defer></script>
+</head>
+<body>
+    <div class="container" id="pinCard">
+        <div class="card">
+            <h1>🎂 Birthday Surprise 🎂</h1>
+            <p>Enter your secret PIN to open your surprise!</p>
+
+            <input type="password" id="pin" placeholder="Enter PIN">
+            <button onclick="checkPin()">Unlock ❤️</button>
+            <p id="message"></p>
+        </div>
+    </div>
+    <div class="birthday-page" id="birthdayPage">
+        <div class="card birthday-card">
+            <h1>Happy Birthday Slwa Rzan! 🎉</h1>
+            <p class="intro">
+                May your day be filled with happiness, love and beautiful memories. ❤️
+            </p>
+            <div class="message-box">
+                <h2>Today is your special day! 💖</h2>
+                <p>
+                    May all your dreams come true.
+                    Keep smiling and always stay happy!
+                </p>
+            </div>
+            <h2>Beautiful Memories 📸</h2>
+            <div class="gallery">
+                <img src="picture1.jpeg" alt="Memory 1">
+                <img src="picture1.jpeg" alt="Memory 2">
+                <img src="picture3.jpeg" alt="Memory 3">
+            </div>
+            <h2>Let's Cut the Cake! 🎂</h2>
+             <div class="cake" id="cake" onclick="cutCake()">
+    <span class="whole-cake">🎂</span>
+    <span class="cake-piece">🍰</span>
+</div>
+            <p id="cakeMessage"></p>
+            <button onclick="showSurprise()">Click for a Surprise 🎁</button>
+            <p class="next-text">There are more surprises waiting for you!</p>
+             <a href="ballon.html" class="message-btn">
+    Next Surprise 🎈
+</a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Balloons</title>
+    <link rel="stylesheet" href="birthday.css">
+    <script src="birthday.js" defer></script>
+</head>
+<body>
+    <div class="balloon-page">
+        <div class="card">
+            <h1>Pop the Balloons! 🎈</h1>
+            <p>Click each balloon to reveal a special wish.</p>
+            <div class="balloon-container">
+                <div class="balloon-item">
+                    <div class="balloon pink" onclick="popBalloon(this, 'wish1')"></div>
+                    <p id="wish1" class="wish">May your life always be full of happiness! ❤️</p>
+                </div>
+                <div class="balloon-item">
+                    <div class="balloon purple" onclick="popBalloon(this, 'wish2')"></div>
+                    <p id="wish2" class="wish">May all your dreams come true! 🌸</p>
+                </div>
+                <div class="balloon-item">
+                    <div class="balloon blue" onclick="popBalloon(this, 'wish3')"></div>
+                    <p id="wish3" class="wish">Keep smiling and shining always! ✨</p>
+                </div>
+                <div class="balloon-item">
+                    <div class="balloon yellow" onclick="popBalloon(this, 'wish4')"></div>
+                    <p id="wish4" class="wish">You deserve all the happiness in the world! 💖</p>
+                </div>
+            </div>
+            <h2 id="finalWish" class="wish">
+                All balloons popped! Lots of love and best wishes! 💕
+            </h2>
+            <a href="special.html" class="message-btn">
+    Read Special Message 💌
+    </a>
+   <a href="birthway.html" class="message-btn">
+    ⬅ Back to Birthday
+   </a>
+        </div>
+    </div>
+</body>
+</html>
